@@ -1,2 +1,20 @@
-.App {
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* TABLET */
+@media screen and (min-width: 480px) and (max-width: 768px) {
+  .page {
+    max-width: 768px;
+    margin: 0 auto;
+  }
+}
+
+/* PHONE    */
+@media screen and (min-width: 320px) and (max-width: 479px) {
+  .page {
+    max-width: 320px;
+    margin: 0 auto;
+  }
 }

@@ -1,0 +1,133 @@
+.search-form {
+  color: white;
+  max-width: 608px;
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.search-title {
+  font-family: "Roboto Slab Regular";
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 64px;
+  margin: 0 0 32px 0;
+}
+
+.search-subtitle {
+  font-family: "Roboto Regular";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  margin: 0 0 88px 0;
+}
+
+.search-bar {
+  position: relative;
+  width: 608px;
+  height: 64px;
+}
+
+.search-input {
+  position: absolute;
+  padding: 21px 40px 21px 24px;
+  width: 544px;
+  border: none;
+  border-radius: 100px;
+  font-family: "Roboto Regular";
+  font-size: 16px;
+  line-height: 22px;
+  color: #1a1b22;
+}
+
+.search-input:focus {
+  outline: 0;
+}
+
+.search-button {
+  position: absolute;
+  left: 440px;
+  width: 168px;
+  height: 64px;
+  color: white;
+  background-color: #2f71e5;
+  border: none;
+  border-radius: 100px;
+  padding: 0;
+  font-family: "Roboto Medium";
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* TABLET */
+@media screen and (min-width: 480px) and (max-width: 768px) {
+  .search-form {
+    max-width: 452px;
+    padding: 38px 0 48px;
+  }
+
+  .search-title {
+    font-size: 36px;
+    line-height: 40px;
+    margin: 0 0 16px 0;
+  }
+
+  .search-subtitle {
+    margin: 0 0 48px 0;
+  }
+
+  .search-bar {
+    width: 452px;
+    height: 56px;
+  }
+
+  .search-input {
+    padding: 17px 40px 17px 24px;
+    width: 384px;
+  }
+
+  .search-button {
+    left: 292px;
+    width: 160px;
+    height: 56px;
+  }
+}
+
+/* PHONE    */
+@media screen and (min-width: 320px) and (max-width: 479px) {
+  .search-form {
+    max-width: 288px;
+    padding: 30px 16px 32px;
+  }
+
+  .search-title {
+    font-size: 36px;
+    line-height: 40px;
+    margin: 0 0 16px 0;
+  }
+
+  .search-subtitle {
+    margin: 0 0 122px 0;
+  }
+
+  .search-bar {
+    width: 288px;
+    height: 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .search-input {
+    position: static;
+    padding: 17px 16px;
+    width: 256px;
+    height: 56px;
+  }
+
+  .search-button {
+    position: static;
+    width: 288px;
+    height: 56px;
+    padding: 16px 116px;
+  }
+}
